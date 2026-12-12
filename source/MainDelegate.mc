@@ -61,15 +61,15 @@ class MainDelegate extends WatchUi.BehaviorDelegate {
         return _c.back();
     }
 
-    // Przytrzymanie dolnego przycisku.
+    // Przytrzymanie dolnego przycisku: ustawienia wjeżdżają od dołu.
     function onMenu() as Boolean {
-        _c.openSettings();
+        _c.openSettings(WatchUi.SLIDE_UP);
         return true;
     }
 
-    // Przesunięcie palcem w dół: ustawienia.
+    // Przesunięcie palcem w dół: ustawienia wjeżdżają od góry, za palcem.
     function onPreviousPage() as Boolean {
-        _c.openSettings();
+        _c.openSettings(WatchUi.SLIDE_DOWN);
         return true;
     }
 

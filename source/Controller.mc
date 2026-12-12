@@ -212,9 +212,10 @@ class Controller {
         return false;
     }
 
-    function openSettings() as Void {
+    // transition: skąd wjeżdża menu (przesunięcie w dół -> SLIDE_DOWN, czyli od góry).
+    function openSettings(transition as WatchUi.SlideType) as Void {
         if (canNavigate()) {
-            SettingsMenu.push(self);
+            SettingsMenu.push(self, transition);
         }
     }
 
