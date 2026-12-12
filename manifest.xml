@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<iq:manifest version="3" xmlns:iq="http://www.garmin.com/xml/connectiq">
+    <!--
+        id: unikalny identyfikator aplikacji. Nie zmieniać po pierwszym wgraniu,
+        bo zegarek potraktuje aplikację jak nową (i zgubi jej zapisane dane).
+        minApiLevel 3.2.0: na razie celujemy w vivoactive 5 (API 5.2), ale niski
+        próg zostawia furtkę dla starszych zegarków w przyszłości.
+    -->
+    <iq:application id="6bce3eacaa964c75bd87ab4c1a140d40" type="watch-app" name="@Strings.AppName" entry="ScrambleTimerApp" launcherIcon="@Drawables.LauncherIcon" minApiLevel="3.2.0">
+
+        <iq:products>
+            <iq:product id="vivoactive5"/>
+        </iq:products>
+
+        <iq:permissions>
+        </iq:permissions>
+
+        <iq:languages>
+            <iq:language>eng</iq:language>
+            <iq:language>pol</iq:language>
+        </iq:languages>
+
+        <iq:barrels>
+        </iq:barrels>
+
+    </iq:application>
+</iq:manifest>

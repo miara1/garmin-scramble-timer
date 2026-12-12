@@ -1,0 +1,3 @@
+# Wersja beta do Connect IQ Store: ten sam kod, inny identyfikator aplikacji.
+# manifest-beta.xml tworzy .\build.ps1 -Beta (z manifest.xml, z identyfikatorem bety).
+project.manifest = manifest-beta.xml
